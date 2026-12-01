@@ -37,11 +37,11 @@ expose OpenXR functionality from a C API to Java and Kotlin code.
 They are equivalent to builds produced from the open-source Jetpack XR Native
 code hosted at https://github.com/google-ar/jetpack-xr-natives/.
 
-Jetpack XR Native Code (release - arcore) imported from: https://x20.corp.google.com/teams/vr-framework/releases/jetpack_xr/jetpack_xr_dec_16_2026/jetpack_xr_dec_16_2026_RC00
+Jetpack XR Native Code (release - arcore) imported from: https://x20.corp.google.com/teams/vr-framework/releases/jetpack_xr/nightly_20261130/nightly_20261130_RC01
 
-Jetpack XR Native Code (release - runtime) imported from: https://x20.corp.google.com/teams/vr-framework/releases/jetpack_xr/jetpack_xr_dec_16_2026/jetpack_xr_dec_16_2026_RC00
+Jetpack XR Native Code (release - runtime) imported from: https://x20.corp.google.com/teams/vr-framework/releases/jetpack_xr/nightly_20261130/nightly_20261130_RC01
 
-Jetpack XR Native Code (release - scenecore) imported from: https://x20.corp.google.com/teams/vr-framework/releases/jetpack_xr/jetpack_xr_dec_16_2026/jetpack_xr_dec_16_2026_RC00
+Jetpack XR Native Code (release - scenecore) imported from: https://x20.corp.google.com/teams/vr-framework/releases/jetpack_xr/nightly_20261130/nightly_20261130_RC01
 
 ## Impress Test Prebuilts
 
